@@ -1,10 +1,4 @@
 
-***
-Dart tutorial
-
-***
-
-
 ### Introduction to Dart
 * What is Dart?
 * Features of Dart
