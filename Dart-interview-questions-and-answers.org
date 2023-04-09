@@ -1,0 +1,29 @@
+*** What is Dart?
+Dart is a programming language developed by Google. It is used for building scalable, high-performance web and mobile applications.
+
+*** What are the features of Dart?
+Some key features of Dart include a modern syntax, optional type annotations, garbage collection, support for both object-oriented and functional programming paradigms, asynchronous programming with async/await syntax, and an efficient virtual machine for fast execution.
+
+*** How does Dart handle null values?
+Dart has a special type called Null to represent null values. By default, Dart variables can hold null values, but you can use the late keyword to indicate that a variable will be initialized later and cannot be null.
+
+*** What is the difference between async and sync methods in Dart?
+async methods allow for asynchronous programming using the await keyword to wait for a Future to complete, while sync methods run synchronously and block the execution until the method has finished running.
+
+*** What is a Future in Dart?
+A Future in Dart is a way to represent a value that will be available at some point in the future. Futures are commonly used for asynchronous programming to represent the result of a computation that may take some time to complete.
+
+*** What is the difference between a List and a Set in Dart?
+A List in Dart is an ordered collection of elements, while a Set is an unordered collection of unique elements.
+
+*** How does Dart handle exceptions?
+Dart uses try-catch blocks to handle exceptions. When an exception is thrown, the program searches for the nearest matching catch block to handle the exception. If no matching catch block is found, the program terminates and prints the stack trace.
+
+*** What is a mixin in Dart?
+A mixin in Dart is a way to reuse code across multiple class hierarchies. Mixins are classes that can be composed with other classes, adding behavior without the need for inheritance.
+
+*** What is the difference between extends and implements in Dart?
+extends is used to create a subclass that inherits behavior from a superclass, while implements is used to specify that a class will implement the behavior defined in an interface.
+
+*** How do you import code from another Dart file?
+You can use the import keyword to import code from another Dart file. You can specify the library that the imported code belongs to and any necessary prefixes for accessing the imported symbols.
